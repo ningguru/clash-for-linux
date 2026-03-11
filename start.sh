@@ -15,7 +15,7 @@ trap 'rc=$?; echo "[ERR] rc=$rc line=$LINENO cmd=$BASH_COMMAND" >&2' ERR
 ############################################
 
 # 加载系统函数库(Only for RHEL Linux)
-[ -f /etc/init.d/functions ] && source /etc/init.d/functions
+#[ -f /etc/init.d/functions ] && source /etc/init.d/functions
 
 #################### 脚本初始化任务 ####################
 
@@ -527,6 +527,7 @@ if [ "$SKIP_CONFIG_REBUILD" != "true" ]; then
 
   if [ "$ReturnStatus" -eq 0 ] && [ -s "$Temp_Dir/clash.yaml" ]; then
     SRC_YAML="$Temp_Dir/clash.yaml"
+    sed -i '/- SCRIPT,/d' "$SRC_YAML"
 
     # 1) 判断是否是完整 Clash 配置（关键字段之一存在即可）
     if grep -qE '^(proxies:|proxy-providers:|rules:|port:|mixed-port:|dns:)' "$SRC_YAML"; then

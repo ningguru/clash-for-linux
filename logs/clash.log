@@ -1,0 +1,8 @@
+time="2026-03-11T10:59:55.977018181+08:00" level=info msg="Start initial configuration in progress"
+time="2026-03-11T10:59:55.991897796+08:00" level=info msg="Geodata Loader mode: memconservative"
+time="2026-03-11T10:59:55.992158183+08:00" level=info msg="Geosite Matcher implementation: succinct"
+time="2026-03-11T10:59:56.002496954+08:00" level=info msg="Initial configuration complete, total time: 24ms"
+time="2026-03-11T11:04:58.016688566+08:00" level=info msg="Start initial configuration in progress"
+time="2026-03-11T11:04:58.027241569+08:00" level=info msg="Geodata Loader mode: memconservative"
+time="2026-03-11T11:04:58.027433921+08:00" level=info msg="Geosite Matcher implementation: succinct"
+time="2026-03-11T11:04:58.034910143+08:00" level=info msg="Initial configuration complete, total time: 17ms"
